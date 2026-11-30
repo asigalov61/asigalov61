@@ -97,7 +97,7 @@
 
 ***
 
-### If you would like to contact me privately, you can find my public contact email on my main profile page. Alternatively, you can open an issue or start a new discussion in the repo(s) you are interested in. I will try to respond ASAP.
+### If you would like to contact me, please open an issue or start a new discussion in the repo(s) you are interested in. I will try to respond ASAP.
 
 ***
 
