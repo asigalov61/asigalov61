@@ -67,6 +67,14 @@
 
 ***
 
+### 🎻[MIDI Arranger](https://huggingface.co/projectlosangeles/midiarr)🎻
+
+#### Turn any solo Piano MIDI into a true multi-instrumental composition with optional drums
+
+#### 🤗[LIVE DEMO](https://huggingface.co/spaces/projectlosangeles/MIDI-Arranger)🤗
+
+***
+
 ### 🥁[Awesome Drums Transformer](https://huggingface.co/asigalov61/Awesome-Drums-Transformer)🥁
 
 #### Need great drums?!? Look no further!!! :)
