@@ -30,8 +30,6 @@
 
 ***
 
-## Notable project
-
 ### 🛠️[tegridy-tools](https://github.com/asigalov61/tegridy-tools)🛠️
 #### Ultimate symbolic music AI toolkit
 
@@ -42,6 +40,10 @@
 
 ## Project Los Angeles 2026 repos reference list
 ### [Legacy repos reference list](https://github.com/asigalov61/asigalov61/blob/main/README_LEGACY.md)
+
+***
+
+## Notable projects
 
 ***
 
