@@ -113,7 +113,7 @@
 
 ***
 
-### If you would like to contact me, please open an issue or start a new discussion in the repo(s) you are interested in. I will try to respond ASAP.
+### If you would like to contact me, please email me or open an issue or start a new discussion in the repo(s) you are interested in. I will try to respond ASAP.
 
 ***
 
