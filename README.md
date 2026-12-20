@@ -22,6 +22,10 @@
 
 ***
 
+## 🎸Join Project Los Angeles on [Suno](https://suno.com/@projectlosangeles)🎸
+
+***
+
 ## Quick Start Guide
 
 ***
